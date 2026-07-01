@@ -141,3 +141,5 @@ $CODEX_HOME/skills/gaokao-application-report
 ## Topics
 
 `gaokao` · `gaokao-zhiyuan` · `gaokao-application` · `codex-skill` · `college-admissions` · `china-education` · `report-generation`
+
+## 仅供参考！！！AI有风险，使用需谨慎
