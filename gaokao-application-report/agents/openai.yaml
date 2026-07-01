@@ -1,0 +1,4 @@
+interface:
+  display_name: "高考志愿报告"
+  short_description: "用字母选项和其它补充收集画像，再生成志愿报告"
+  default_prompt: "Use $gaokao-application-report to infer the admission year from the current date, first run the blocking A/B/C/D letter-option intake without asking year, ask gender and age as separate blocking questions, include an `其它：____` manual-input option on every question, allow multi-select, skipped/fuzzy answers, and free-text supplements, then research the candidate score/rank and produce one complete chart-rich report whose opening directly names the best school-major candidate, backups, and probability/confidence judgments."

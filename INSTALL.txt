@@ -1,0 +1,18 @@
+Gaokao Application Report skill package
+
+Install on Windows PowerShell:
+  1. Unzip this package.
+  2. Run: powershell -ExecutionPolicy Bypass -File .\install.ps1
+
+Install on macOS/Linux:
+  1. Unzip this package.
+  2. Run: chmod +x ./install.sh && ./install.sh
+
+The installer copies gaokao-application-report into:
+  $CODEX_HOME/skills
+
+If CODEX_HOME is not set, it uses:
+  ~/.codex/skills
+
+If an older gaokao-application-report skill exists, the installer backs it up
+with a timestamp before copying the new one.
